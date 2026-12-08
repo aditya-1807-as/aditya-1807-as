@@ -1,33 +1,32 @@
-<!--
-╔══════════════════════════════════════════════════════════════════════╗
-  ADITYA ASTHANA · GITHUB PROFILE
-  IMPORTANT: Replace aditya-1807-as with your actual GitHub username.
-╚══════════════════════════════════════════════════════════════════════╝
--->
-
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=220&text=ADITYA%20ASTHANA&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=FULL-STACK%20DEVELOPER%20%20%E2%80%A2%20%20AI%20ENTHUSIAST%20%20%E2%80%A2%20%20JAVA%20ENGINEER&descAlignY=60&descSize=15&color=0:070B17,35:111C3D,70:173B72,100:00D4FF&animation=fadeIn" alt="Aditya Asthana profile banner"/>
+<!-- Animated Wave Banner -->
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=240&text=ADITYA%20ASTHANA&fontSize=54&fontColor=FFFFFF&fontAlignY=36&desc=INCOMING%20ASSOCIATE%20PRODUCT%20ENGINEER%20%40%20DELTAX%20(JAN%202027)%20%E2%80%A2%20JAVA%20%26%20AI%20SYSTEMS&descAlignY=58&descSize=14&color=0:090D16,35:0F172A,70:1E3A8A,100:22C55E&animation=fadeIn" alt="Aditya Asthana Banner"/>
 
-<a href="https://readme-typing-svg.demolab.com">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=2400&pause=700&color=58D9FF&center=true&vCenter=true&width=700&lines=Building+things+that+solve+real+problems.;Java+%7C+Spring+Boot+%7C+React+%7C+AI;Turning+curiosity+into+working+software.;B.Tech+CSE+%E2%80%A2+Class+of+2027" alt="Animated developer tagline"/>
+<!-- Animated Typing Tagline -->
+<a href="https://github.com/aditya-1807-as">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=19&duration=2500&pause=800&color=A3E635&center=true&vCenter=true&width=780&lines=Incoming+Associate+Product+Engineer+%40+DeltaX+(Jan+2027);Java+21+%7C+Spring+Boot+3+%7C+React+18+%7C+MySQL+%7C+AI+Gateways;Building+secure%2C+concurrency-safe+backend+systems;B.Tech+CSE+%E2%80%A2+9.2+CGPA+%E2%80%A2+150%2B+LeetCode+Solved" alt="Typing Animation"/>
 </a>
 
 <br/>
 
-<a href="https://www.linkedin.com/in/adityaasthana1109"><img src="https://img.shields.io/badge/LINKEDIN-0B66C3?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<!-- Social & Profile Action Badges -->
+<a href="https://www.linkedin.com/in/adityaasthana1109"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
 &nbsp;
-<a href="https://leetcode.com/u/adityaasthana1807/"><img src="https://img.shields.io/badge/LEETCODE-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"/></a>
+<a href="https://leetcode.com/u/adityaasthana1807/"><img src="https://img.shields.io/badge/LeetCode_150%2B-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"/></a>
 &nbsp;
-<a href="mailto:adityaasthana1807@gmail.com"><img src="https://img.shields.io/badge/EMAIL-EB4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+<a href="mailto:adityaasthana1807@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 &nbsp;
-<a href="https://github.com/aditya-1807-as"><img src="https://img.shields.io/badge/GITHUB-161B22?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
+<a href="https://github.com/aditya-1807-as"><img src="https://img.shields.io/badge/GitHub-111318?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
 
 <br/><br/>
 
-<img src="https://komarev.com/ghpvc/?username=aditya-1807-as&style=for-the-badge&color=155EEF&label=PROFILE+VIEWS" alt="Profile views"/>
+<!-- Live Status Strip -->
+<img src="https://komarev.com/ghpvc/?username=aditya-1807-as&style=for-the-badge&color=2563EB&label=PROFILE+VIEWS" alt="Profile Views"/>
 &nbsp;
-<img src="https://img.shields.io/badge/OPEN_TO-BACKEND%20%26%20FULL--STACK%20ROLES-00C896?style=for-the-badge" alt="Open to opportunities"/>
+<img src="https://img.shields.io/badge/NEXT_ROLE-Associate_Product_Engineer_%40_DeltaX_(Jan_2027)-84CC16?style=for-the-badge&labelColor=111318" alt="Incoming DeltaX Role"/>
+&nbsp;
+<img src="https://img.shields.io/badge/CGPA-9.2%20%2F%2010-2563EB?style=for-the-badge&labelColor=111318" alt="CGPA 9.2"/>
 
 </div>
 
@@ -35,239 +34,183 @@
 
 <table>
 <tr>
-<td width="58%" valign="top">
+<td width="56%" valign="top">
 
-## `> whoami`
+### `>_ about_me.json`
 
-Hey! I'm **Aditya Asthana** — a Computer Science Engineering student and developer who enjoys building polished web experiences, backend systems, and AI-powered applications.
-
-- 🎓 **B.Tech CSE** · 2023–2027
-- 📍 **SRCEM, Lucknow**
-- 📊 **CGPA:** 9.2 / 10
-- 💼 **Former Full-Stack Intern** at Digital Guruji
-- 🏆 **CodeRush AI Hackathon** — Runner-up
-- 🇮🇳 **Smart India Hackathon 2025** — External-round selection
-
-</td>
-<td width="42%" valign="top">
-
-## `> current_focus`
-
-```text
-01  Java & Spring Boot
-02  REST API design
-03  SQL & database design
-04  Data Structures & Algorithms
-05  AI-powered applications
+```json
+{
+  "name": "Aditya Asthana",
+  "degree": "B.Tech CSE (2023–2027) · SRCEM, Lucknow",
+  "cgpa": "9.2 / 10",
+  "incoming_role": {
+    "title": "Associate Product Engineer",
+    "company": "DeltaX",
+    "start": "January 2027"
+  },
+  "past_experience": "Full-Stack Dev Intern @ Digital Guruji",
+  "focus": [
+    "Java 21 & Spring Boot Architecture",
+    "Applied Cryptography & API Security",
+    "Concurrency-Safe Distributed Backends",
+    "Multi-Provider AI Gateways & React UI"
+  ]
+}
 ```
 
-<br/>
+</td>
+<td width="44%" valign="top">
 
-<img src="https://img.shields.io/badge/BUILDING-ONE_COMMIT_AT_A_TIME-58D9FF?style=flat-square&labelColor=0D1117" alt="Building one commit at a time"/>
+### 🧭 Career & Engineering Timeline
+
+- 🚀 **Jan 2027 — Incoming Associate Product Engineer @ DeltaX**  
+  <sub>Joining DeltaX to engineer scalable product systems & full-stack workflows.</sub>
+
+- 💼 **Apr 2025 – Aug 2025 — Full-Stack Dev Intern @ Digital Guruji**  
+  <sub>Built an AI Infographics Generator with Gemini + MarkupGo (~40% faster creation).</sub>
+
+- 🏆 **2025 — Smart India Hackathon (External Round) & CodeRush AI Runner-Up**  
+  <sub>Selected for *Unseen Jharkhand* & placed 2nd at GDG On Campus hackathon.</sub>
+
+- 🎓 **2023 – 2027 — B.Tech CSE · 9.2/10 CGPA**  
+  <sub>Core CS: DSA, OOP, DBMS, OS, Computer Networks.</sub>
 
 </td>
 </tr>
 </table>
 
-## ⚡ Tech arsenal
+---
+
+## ⚡ Tech Stack & Engineering Arsenal
 
 <div align="center">
 
-<table>
-<tr>
-<td align="center" width="33%">
-
-**LANGUAGES**
-
-<img src="https://skillicons.dev/icons?i=java,js,python,c&theme=dark" alt="Java, JavaScript, Python, C"/>
-
-</td>
-<td align="center" width="33%">
-
-**FRONTEND**
-
-<img src="https://skillicons.dev/icons?i=react,html,css&theme=dark" alt="React, HTML, CSS"/>
-
-</td>
-<td align="center" width="33%">
-
-**BACKEND**
-
-<img src="https://skillicons.dev/icons?i=spring,nodejs,express&theme=dark" alt="Spring, Node.js, Express"/>
-
-</td>
-</tr>
-<tr>
-<td align="center">
-
-**DATA & CLOUD**
-
-<img src="https://skillicons.dev/icons?i=mysql,firebase&theme=dark" alt="MySQL and Firebase"/>
-
-</td>
-<td align="center">
-
-**DEVELOPER TOOLS**
-
-<img src="https://skillicons.dev/icons?i=git,github,maven&theme=dark" alt="Git, GitHub and Maven"/>
-
-</td>
-<td align="center">
-
-**AI**
-
-<img src="https://img.shields.io/badge/Gemini_API-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Gemini API"/>
-<br/>
-<img src="https://img.shields.io/badge/Generative_AI-8B5CF6?style=for-the-badge&logo=sparkles&logoColor=white" alt="Generative AI"/>
-
-</td>
-</tr>
-</table>
-
-<img src="https://img.shields.io/badge/CORE_CS-DSA%20%7C%20OOP%20%7C%20DBMS%20%7C%20OS%20%7C%20NETWORKS-172554?style=for-the-badge" alt="Core computer science"/>
+| Domain | Technologies & Tools |
+|---|---|
+| **Languages** | <img src="https://skillicons.dev/icons?i=java,js,python,c&theme=dark" alt="Java, JavaScript, Python, C"/> |
+| **Backend & Security** | <img src="https://skillicons.dev/icons?i=spring,nodejs,express,maven&theme=dark" alt="Spring Boot, Node.js, Express, Maven"/> &nbsp; ![Spring Security](https://img.shields.io/badge/Spring_Security-6DB33F?style=for-the-badge&logo=springsecurity&logoColor=white) ![JWT](https://img.shields.io/badge/JWT-111318?style=for-the-badge&logo=jsonwebtokens&logoColor=A3E635) |
+| **Frontend & UI** | <img src="https://skillicons.dev/icons?i=react,vite,html,css&theme=dark" alt="React, Vite, HTML5, CSS3"/> |
+| **Databases & Cloud** | <img src="https://skillicons.dev/icons?i=mysql,firebase,docker&theme=dark" alt="MySQL, Firebase, Docker"/> &nbsp; ![TiDB](https://img.shields.io/badge/TiDB_Serverless-E30C34?style=for-the-badge&logo=mysql&logoColor=white) |
+| **AI & API Ecosystems** | ![Gemini](https://img.shields.io/badge/Google_Gemini-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white) ![OpenAI](https://img.shields.io/badge/OpenAI_Compatible-111318?style=for-the-badge&logo=openai&logoColor=A3E635) ![Anthropic](https://img.shields.io/badge/Anthropic_Claude-65A30D?style=for-the-badge) ![OpenRouter](https://img.shields.io/badge/OpenRouter-2563EB?style=for-the-badge) |
 
 </div>
 
 ---
 
-## 🚀 Selected work
+## 🛠️ Featured Engineering Projects
+
+### 🛡️ [KeyShield — AI Key Governance & Multi-Provider Gateway](https://api-platform-r5ik.onrender.com)
+<a href="https://api-platform-r5ik.onrender.com"><img src="https://img.shields.io/badge/LIVE_DEMO-api--platform--r5ik.onrender.com-84CC16?style=flat-square&logo=render&logoColor=111318&labelColor=111318" alt="Live Demo"/></a> <a href="https://api-platform-r5ik.onrender.com/swagger-ui.html"><img src="https://img.shields.io/badge/SWAGGER-OpenAPI_Docs-2563EB?style=flat-square" alt="Swagger"/></a> <img src="https://img.shields.io/badge/CRYPTO-AES--256--GCM_%2B_SHA--256-0F172A?style=flat-square" alt="Crypto"/> <img src="https://img.shields.io/badge/TESTS-32%2F32_Passing-16A34A?style=flat-square" alt="32 Tests"/>
+
+> An enterprise-style **OpenRouter-inspired AI Gateway** for encrypting, verifying, rotating, and deleting upstream LLM provider keys while issuing scoped virtual keys with atomic quota & spend enforcement.
+
+- **Two-Tier Cryptography:** Upstream BYOK keys (**OpenAI, Anthropic, Gemini, DeepSeek, Mistral, OpenRouter**) encrypted at rest with **AES-256-GCM** (unique 12-byte random IV); client virtual keys (`ak_live_...`) stored as one-way **SHA-256** hashes and verified in constant time (`MessageDigest.isEqual`).
+- **Concurrency-Safe Quota Engine:** Conditional SQL updates (`UPDATE ... WHERE request_count < quota`) leveraging InnoDB/TiDB row locks—proven with a **30-thread concurrency integration test** (`ExecutorService` + `CountDownLatch`).
+- **Multi-Provider Normalization & Fallbacks:** Single OpenAI-compatible endpoint (`/api/v1/chat/completions`) translating across OpenAI, Anthropic `/v1/messages`, and Google Gemini `generateContent` with automatic `fallbackModels` retry on `429`/`5xx`, per-key model allowlists (`403`), and USD spend metering.
+- **Full-Stack Console & Single-Container Docker:** React 18 UI with interactive 3D hero, Provider Vault, Virtual Key scopes, Admin Center, and multi-stage `Dockerfile` deployed on Render + TiDB Cloud Serverless.
+
+---
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### ✦ AI Infographics Generator
-<img src="https://img.shields.io/badge/AI-Powered-7C3AED?style=flat-square" alt="AI powered"/> <img src="https://img.shields.io/badge/INTERNSHIP-Digital_Guruji-0EA5E9?style=flat-square" alt="Internship project"/>
+### ✨ AI Infographics Generator
+<img src="https://img.shields.io/badge/INTERNSHIP-Digital_Guruji-0EA5E9?style=flat-square" alt="Digital Guruji"/> <img src="https://img.shields.io/badge/AI-Gemini_%2B_MarkupGo-7C3AED?style=flat-square" alt="Gemini"/>
 
-Built a web app that transforms natural-language prompts into custom infographics.
+Built from scratch during my Full-Stack Internship to convert natural-language prompts into export-ready infographics.
 
-**Highlights**
-- Gemini API for AI-generated content
-- MarkupGo API for rendering and PDF downloads
-- 10+ reusable templates
-- Reduced design effort by approximately 40%
+- **Gemini API** for structured content generation
+- **MarkupGo API** for high-fidelity rendering & PDF export
+- **10+ reusable templates** reducing design effort by **~40%**
 
-**Stack:** React / Web technologies · Gemini API · MarkupGo
+**Stack:** `React` · `Gemini API` · `MarkupGo` · `REST`
 
 </td>
 <td width="50%" valign="top">
 
-### ✦ Online Book Store
-<img src="https://img.shields.io/badge/JAVA-WEB_APP-ED8B00?style=flat-square" alt="Java web app"/> <img src="https://img.shields.io/badge/DATABASE-MySQL-4479A1?style=flat-square" alt="MySQL"/>
+### 📚 Online Book Store
+<img src="https://img.shields.io/badge/JAVA_EE-MVC_Web_App-ED8B00?style=flat-square" alt="Java Web App"/> <img src="https://img.shields.io/badge/DB-MySQL-4479A1?style=flat-square" alt="MySQL"/>
 
-A Java web application for practising a structured server-side Java stack.
+Full-stack server-rendered Java web application built on clean MVC architecture.
 
-**Highlights**
-- Servlet and JSP request handling
-- JDBC database operations
-- Admin/User role-based access and sessions
-- Normalized schema with 2 tables and 15+ seed records
+- **Servlets & JSP** lifecycle & HTTP request routing
+- **JDBC** persistence with normalized MySQL schema
+- **Session-based RBAC** separating Admin & User workflows
 
-**Stack:** Java · JDBC · JSP · Servlets · MySQL · Tomcat · Maven
+**Stack:** `Java` · `Servlets` · `JSP` · `JDBC` · `MySQL` · `Tomcat`
 
 </td>
 </tr>
 </table>
 
-<div align="center">
-
-> 💡 Have an interesting backend, full-stack, or AI project? **Let's build something useful.**
-
-</div>
-
 ---
 
-### 🛡️ KeyShield — API Key & AI Gateway Management Platform
-<img src="https://img.shields.io/badge/SECURITY-Zero--Knowledge-0EA5E9?style=flat-square" alt="Zero-knowledge security"/> <img src="https://img.shields.io/badge/AI-Multi--Model_Routing-7C3AED?style=flat-square" alt="Multi-model routing"/> <img src="https://img.shields.io/badge/STACK-Java_21_%7C_Spring_Boot_3-ED8B00?style=flat-square" alt="Java 21 and Spring Boot 3"/>
-
-An enterprise-style API gateway for secure API key management, usage governance, and OpenAI-compatible multi-model routing.
-
-**Highlights**
-- **Zero-knowledge API key storage:** SHA-256 key hashing and constant-time authentication.
-- **Role-based access control:** Spring Security and JWT-based authorization.
-- **Concurrency-safe quotas:** Atomic MySQL rate limiting and usage quota enforcement designed to prevent race-condition over-deductions during traffic bursts.
-- **Multi-model routing:** OpenAI-compatible interface for routing requests across models.
-- **Live operations dashboard:** React 18 glassmorphic UI with audit telemetry and latency charts.
-
-**Stack:** Java 21 · Spring Boot 3 · Spring Security · JWT · MySQL · React 18
-
-## 🧩 LeetCode · live profile stats
+## 🧩 Coding & GitHub Analytics
 
 <div align="center">
 
+<!-- LeetCode Card -->
 <a href="https://leetcode.com/u/adityaasthana1807/">
-  <img width="72%" src="https://leetcard.jacoblin.cool/adityaasthana1807?theme=dark&font=JetBrains%20Mono&ext=heatmap" alt="Live LeetCode solved count, difficulty breakdown and activity heatmap"/>
-</a>
-
-<br/>
-
-<a href="https://leetcode.com/u/adityaasthana1807/"><img src="https://img.shields.io/badge/VIEW_PROFILE-SOLVE.%20LEARN.%20REPEAT-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="View LeetCode profile"/></a>
-
-</div>
-
-<sub>Live card provided by a third-party service. If it fails to load or appears out of date, use the LeetCode profile link above for the latest information.</sub>
-
----
-
-## 📈 GitHub analytics
-
-<div align="center">
-
-<a href="https://github.com/aditya-1807-as">
-  <img height="175" src="https://github-readme-stats.vercel.app/api?username=aditya-1807-as&show_icons=true&hide_border=true&rank_icon=github&theme=tokyonight&bg_color=0D1117&title_color=58D9FF&icon_color=7C8CFF&text_color=C9D1D9" alt="GitHub overview statistics"/>
-</a>
-<a href="https://github.com/aditya-1807-as">
-  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=aditya-1807-as&layout=compact&hide_border=true&theme=tokyonight&bg_color=0D1117&title_color=58D9FF&text_color=C9D1D9&langs_count=6" alt="Most-used programming languages"/>
+  <img width="74%" src="https://leetcard.jacoblin.cool/adityaasthana1807?theme=dark&font=JetBrains%20Mono&ext=heatmap" alt="LeetCode Stats & Heatmap"/>
 </a>
 
 <br/><br/>
 
+<!-- GitHub Stats + Top Languages -->
 <a href="https://github.com/aditya-1807-as">
-  <img width="72%" src="https://streak-stats.demolab.com?user=aditya-1807-as&theme=tokyonight&hide_border=true&background=0D1117&ring=58D9FF&fire=FF9E64&currStreakLabel=58D9FF" alt="GitHub contribution streak"/>
+  <img height="175" src="https://github-readme-stats.vercel.app/api?username=aditya-1807-as&show_icons=true&hide_border=true&rank_icon=github&theme=tokyonight&bg_color=0F172A&title_color=A3E635&icon_color=3B82F6&text_color=E2E8F0" alt="GitHub Stats"/>
+</a>
+<a href="https://github.com/aditya-1807-as">
+  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=aditya-1807-as&layout=compact&hide_border=true&theme=tokyonight&bg_color=0F172A&title_color=A3E635&text_color=E2E8F0&langs_count=6" alt="Top Languages"/>
 </a>
 
 <br/><br/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=aditya-1807-as&bg_color=0D1117&color=C9D1D9&line=58D9FF&point=7C8CFF&area=true&hide_border=true" width="96%" alt="GitHub contribution activity graph"/>
+<!-- Streak Stats -->
+<a href="https://github.com/aditya-1807-as">
+  <img width="72%" src="https://streak-stats.demolab.com?user=aditya-1807-as&theme=tokyonight&hide_border=true&background=0F172A&ring=A3E635&fire=3B82F6&currStreakLabel=A3E635" alt="GitHub Streak"/>
+</a>
+
+<br/><br/>
+
+<!-- Contribution Graph -->
+<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=aditya-1807-as&bg_color=0F172A&color=E2E8F0&line=84CC16&point=3B82F6&area=true&hide_border=true" alt="Activity Graph"/>
 
 </div>
 
 ---
 
-## 🏆 Milestones & learning
+## 🏆 Achievements & Certifications
 
 <table>
 <tr>
 <td align="center" width="25%">
 
 ### 🥈
-**Hackathon Runner-up**
-
-<sub>GDG On Campus · CodeRush AI</sub>
+**CodeRush AI Runner-Up**  
+<sub>GDG On Campus · SRMCEM</sub>
 
 </td>
 <td align="center" width="25%">
 
 ### 🇮🇳
-**SIH 2025**
-
-<sub>External-round selection</sub>
+**SIH 2025 Finalist**  
+<sub>External Round · *Unseen Jharkhand*</sub>
 
 </td>
 <td align="center" width="25%">
 
 ### ☁️
-**Gen AI & Cloud Study Jam**
-
-<sub>GDG On Campus · 2024</sub>
+**Gen AI & Cloud Jam**  
+<sub>GDG On Campus · Oct–Nov 2024</sub>
 
 </td>
 <td align="center" width="25%">
 
 ### 🤖
-**Generative AI & Cloud Bootcamp**
-
-<sub>GDG On Campus · 2025</sub>
+**Gen AI & Cloud Bootcamp**  
+<sub>GDG On Campus · Oct–Nov 2025</sub>
 
 </td>
 </tr>
@@ -275,22 +218,20 @@ An enterprise-style API gateway for secure API key management, usage governance,
 
 ---
 
-## 🤝 Let's connect
-
 <div align="center">
 
-**I'm interested in backend engineering, Java development, AI products, and collaborating on meaningful projects.**
+### 🤝 Let's Build Something Meaningful
 
-<br/>
-
-<a href="https://www.linkedin.com/in/adityaasthana1109"><img src="https://img.shields.io/badge/LET'S_CONNECT-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn"/></a>
-<a href="mailto:adityaasthana1807@gmail.com"><img src="https://img.shields.io/badge/DROP_A_MAIL-Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Aditya"/></a>
-<a href="https://leetcode.com/u/adityaasthana1807/"><img src="https://img.shields.io/badge/CODE_WITH_ME-LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"/></a>
+<a href="https://www.linkedin.com/in/adityaasthana1109"><img src="https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+&nbsp;
+<a href="mailto:adityaasthana1807@gmail.com"><img src="https://img.shields.io/badge/Email_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/></a>
+&nbsp;
+<a href="https://leetcode.com/u/adityaasthana1807/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"/></a>
 
 <br/><br/>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=130&section=footer&color=0:00D4FF,45:173B72,100:070B17" alt="Blue gradient footer"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=0:22C55E,45:1E3A8A,100:090D16" alt="Footer Wave"/>
 
-<sub><b>“Stay curious. Ship consistently. Keep getting better.”</b></sub>
+<sub><b>“Stay curious. Ship consistently. Engineer for scale.”</b></sub>
 
 </div>
